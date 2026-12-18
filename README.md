@@ -197,7 +197,7 @@ timeline
 | Role | Organization | Period |
 | --- | --- | --- |
 | 🎓 **Databricks Student Fellow** | Databricks | Aug 2026 – Present |
-| 👥 **AWS Student Builder Group Leader** | Amazon Web Services · SNS College of Engineering | Aug 2026 – Present |
+| 👥 **AWS Student Builder Group Leader** | Amazon Web Services · SNS College of Engineering | Sep 2026 – Present |
 | 📋 **Student Placement Coordinator** | SNS College of Engineering | 2026 – Present |
 | 🤝 **Organizing Team Member** | AWS User Group Madurai | Active |
 
